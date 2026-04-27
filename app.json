@@ -11,30 +11,15 @@
       "backgroundColor": "#1E40AF"
     },
     "ios": {
-      "supportsTablet": true,
-      "infoPlist": {
-        "NSLocationWhenInUseUsageDescription": "Location is required to verify survey and attendance locations.",
-        "NSLocationAlwaysUsageDescription": "Location is required to verify survey and attendance locations.",
-        "NSCameraUsageDescription": "Camera access is needed to capture site survey images.",
-        "NSPhotoLibraryUsageDescription": "Photo library access is needed to upload survey images."
-      }
+      "supportsTablet": true
     },
     "android": {
       "adaptiveIcon": {
         "backgroundColor": "#1E40AF"
       },
-      "permissions": [
-        "ACCESS_FINE_LOCATION",
-        "ACCESS_COARSE_LOCATION",
-        "CAMERA",
-        "READ_EXTERNAL_STORAGE",
-        "WRITE_EXTERNAL_STORAGE"
-      ]
+      "package": "com.anonymous.surveyapp"
     },
     "plugins": [
-      "expo-location",
-      "expo-image-picker",
-      "expo-document-picker",
       "expo-secure-store"
     ]
   }
